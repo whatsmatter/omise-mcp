@@ -62,6 +62,8 @@ async function main() {
     const server = new Server({
       name: config.server.name,
       version: config.server.version,
+    }, {
+      capabilities: { tools: {} },
     });
 
     // Server info is handled automatically by MCP SDK
